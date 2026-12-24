@@ -2,3 +2,7 @@ node_modules/
 .env
 credentials.json
 *.log
+
+# local runtime state holds account credentials
+state.json
+state.json_Zone.Identifier
